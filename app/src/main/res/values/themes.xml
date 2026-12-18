@@ -1,0 +1,5 @@
+<resources>
+    <color name="ic_bg">#1B1033</color>
+    <style name="Theme.Noctix" parent="android:Theme.Material.NoActionBar"/>
+    <style name="Theme.Noctix.Clear" parent="android:Theme.Translucent.NoTitleBar"/>
+</resources>
